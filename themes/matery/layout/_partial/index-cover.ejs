@@ -9,6 +9,26 @@ site.posts.forEach(function (post) {
 var coverPostsCount = coverPosts.length;
 %>
 
+<style>
+.index-cover.carousel, .index-cover .carousel-item { height: 375px !important; }
+.index-cover .carousel-item .container { padding-top: 66px !important; }
+.index-cover .brand .title { font-size: 1.8rem !important; margin: 4px 0 6px 0 !important; line-height: 1.3 !important; }
+.index-cover .brand .description { font-size: 0.92rem !important; margin-bottom: 10px !important; }
+.author-hero-card { display: flex; align-items: center; justify-content: center; width: 520px; max-width: 92%; margin: 0 auto 10px auto; background: rgba(0,0,0,0.35); padding: 7px 16px; border-radius: 40px; text-align: left; gap: 12px; }
+.author-hero-card img { width: 52px; height: 52px; border-radius: 50%; border: 2px solid #fff; object-fit: cover; flex-shrink: 0; }
+.author-hero-card .a-name { font-size: 1rem; font-weight: bold; color: #fff; line-height: 1.35; }
+.author-hero-card .a-desc { font-size: 0.8rem; color: rgba(255,255,255,0.95); line-height: 1.35; }
+.index-cover .cover-btns { display: none !important; }
+.index-cover .cover-btns .btn { padding: 0 18px !important; height: 32px !important; line-height: 32px !important; font-size: 13px !important; }
+.index-cover .cover-social-link { margin: 2px 0 0 0 !important; }
+article.articles { margin-top: 6px !important; margin-bottom: 10px !important; }
+article .card-image img { height: 140px !important; }
+article .card .card-content { padding: 10px 12px !important; }
+article .card .card-content .summary { max-height: 40px; overflow: hidden; font-size: 12px; line-height: 1.4; }
+article .card-action.article-tags { padding: 6px 10px !important; }
+article .card-action.article-tags .chip { font-size: 11px !important; padding: 2px 8px !important; margin: 1px 2px !important; }
+</style>
+
 <div class="carousel carousel-slider center index-cover" data-indicators="true" style="margin-top: -64px;">
     <% if (coverPostsCount > 0 && theme.cover.showPrevNext) { %>
         <div id="prev-cover" class="left waves-effect carousel-control">
@@ -23,6 +43,13 @@ var coverPostsCount = coverPosts.length;
         <div class="container">
             <%- partial('_partial/bg-cover-content') %>
 
+            <div class="author-hero-card">
+                <img src="<%- url_for('/medias/avatar.jpg') %>" alt="闫政佳头像">
+                <div>
+                    <div class="a-name">博主头像 ｜ 作者：闫政佳</div>
+                    <div class="a-desc">在校大学生 · 分享《奇迹·笨小孩》《乐业中国·第二季》观影记录与 Python 数据清洗实践</div>
+                </div>
+            </div>
             <div class="cover-btns">
                 <a href="<%=
                         [theme.dream, theme.music, theme.video, theme.recommend]

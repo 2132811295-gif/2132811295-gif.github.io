@@ -1,4 +1,4 @@
-# Matery 主题个性化配置（覆盖 themes/matery/_config.yml 对应项）
+# Matery 主题个性化配置
 menu:
   首页:
     url: /
@@ -25,17 +25,35 @@ time:
   minute: 0
   second: 0
 
-dream:
+cover:
+  autoLoop: false
+  showPrevNext: false
+  showIndicators: false
+
+banner:
   enable: true
-  showTitle: true
-  title: 少年当有凌云志
-  text: 所谓奇迹，不过是平凡的人把一件小事做到极致；所谓成长，就是在挫折里依然相信光、追随光、成为光。
+  random: false
+
+subtitle:
+  enable: false
+
+dream:
+  enable: false
 
 music:
   enable: false
 
+recommend:
+  enable: false
+
 video:
   enable: false
+
+indexbtn:
+  enable: true
+  name: GitHub
+  icon: fab fa-github-alt
+  url: https://github.com/2132811295-gif
 
 postInfo:
   date: true
@@ -47,19 +65,21 @@ postInfo:
 
 toc:
   enable: true
-  number: true
+  heading: h2, h3, h4
+  collapseDepth: 0
+  showToggleBtn: true
 
-socialLink:
-  github: https://github.com/2132811295-gif
-  email: yanzhengjia@users.noreply.github.com
-  facebook:
-  twitter:
-  qq:
-  weibo:
+reward:
+  enable: false
 
 mathjax:
   enable: false
 
-summary:
-  trigger: auto
-  limit: 300
+socialLink:
+  github: https://github.com/2132811295-gif
+  email: 2132811295-gif@users.noreply.github.com
+  facebook:
+  twitter:
+  qq:
+  weibo:
+  rss: true

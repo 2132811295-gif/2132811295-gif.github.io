@@ -12,10 +12,10 @@
     "version": "8.1.2"
   },
   "dependencies": {
-    "hexo": "file:../materials/hexo博客/hexo-tgz/hexo-8.1.2.tgz",
+    "hexo": "^8.1.2",
     "hexo-abbrlink": "^2.2.1",
-    "hexo-cli": "file:../materials/hexo博客/hexo-tgz/hexo-cli-4.3.2.tgz",
-    "hexo-deployer-git": "file:../materials/hexo博客/hexo-tgz/hexo-deployer-git-4.0.0.tgz",
+    "hexo-cli": "^4.3.2",
+    "hexo-deployer-git": "^4.0.0",
     "hexo-generator-archive": "^2.0.0",
     "hexo-generator-category": "^2.0.0",
     "hexo-generator-feed": "^4.0.0",
@@ -24,11 +24,11 @@
     "hexo-generator-tag": "^2.0.0",
     "hexo-renderer-ejs": "^2.0.0",
     "hexo-renderer-marked": "^7.0.0",
-    "hexo-renderer-pug": "file:../materials/hexo博客/hexo-tgz/hexo-renderer-pug-3.0.0.tgz",
-    "hexo-renderer-stylus": "file:../materials/hexo博客/hexo-tgz/hexo-renderer-stylus-3.0.1.tgz",
+    "hexo-renderer-pug": "^3.0.0",
+    "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0",
     "hexo-theme-landscape": "^1.0.0",
-    "hexo-theme-matery": "file:../materials/hexo博客/hexo-themes-tgz/hexo-theme-matery-2.0.1.tgz",
+    "hexo-theme-matery": "^2.0.1",
     "hexo-wordcount": "^6.0.1"
   }
 }
