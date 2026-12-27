@@ -5,7 +5,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="keywords" content="闫政佳,电影观后感,奇迹笨小孩,大学生创业,上海餐饮数据分析">
-    <meta name="description" content="闫政佳的个人博客，分享电影观后感、大学生创业思考与餐饮数据洞察。">
+    <meta name="description" content="光影与思考同行——闫政佳的观影记录与 Python 数据清洗实践">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
     <meta name="renderer" content="webkit|ie-stand|ie-comp">
@@ -264,7 +264,7 @@
         <div class="logo-name">闫政佳</div>
         <div class="logo-desc">
             
-            闫政佳的个人博客，分享电影观后感、大学生创业思考与餐饮数据洞察。
+            光影与思考同行——闫政佳的观影记录与 Python 数据清洗实践
             
         </div>
     </div>
@@ -481,6 +481,26 @@
     
 
 
+<style>
+.index-cover.carousel, .index-cover .carousel-item { height: 375px !important; }
+.index-cover .carousel-item .container { padding-top: 66px !important; }
+.index-cover .brand .title { font-size: 1.8rem !important; margin: 4px 0 6px 0 !important; line-height: 1.3 !important; }
+.index-cover .brand .description { font-size: 0.92rem !important; margin-bottom: 10px !important; }
+.author-hero-card { display: flex; align-items: center; justify-content: center; width: 520px; max-width: 92%; margin: 0 auto 10px auto; background: rgba(0,0,0,0.35); padding: 7px 16px; border-radius: 40px; text-align: left; gap: 12px; }
+.author-hero-card img { width: 52px; height: 52px; border-radius: 50%; border: 2px solid #fff; object-fit: cover; flex-shrink: 0; }
+.author-hero-card .a-name { font-size: 1rem; font-weight: bold; color: #fff; line-height: 1.35; }
+.author-hero-card .a-desc { font-size: 0.8rem; color: rgba(255,255,255,0.95); line-height: 1.35; }
+.index-cover .cover-btns { margin: 4px 0 4px 0 !important; }
+.index-cover .cover-btns .btn { padding: 0 18px !important; height: 32px !important; line-height: 32px !important; font-size: 13px !important; }
+.index-cover .cover-social-link { margin: 2px 0 0 0 !important; }
+article.articles { margin-top: 6px !important; margin-bottom: 10px !important; }
+article .card-image img { height: 140px !important; }
+article .card .card-content { padding: 10px 12px !important; }
+article .card .card-content .summary { max-height: 40px; overflow: hidden; font-size: 12px; line-height: 1.4; }
+article .card-action.article-tags { padding: 6px 10px !important; }
+article .card-action.article-tags .chip { font-size: 11px !important; padding: 2px 8px !important; margin: 1px 2px !important; }
+</style>
+
 <div class="carousel carousel-slider center index-cover" data-indicators="true" style="margin-top: -64px;">
     
 
@@ -491,30 +511,13 @@
         <div class="brand">
             <div class="title center-align">
                 
-                光影与思考同行，记录成长足迹
+                闫政佳的个人博客
                 
             </div>
 
             <div class="description center-align">
                 
-                <span id="subtitle"></span>
-                <script src="/libs/typed/typed.js"></script>
-                <script>
-                    var typed = new Typed("#subtitle", {
-                        strings: [ 
-                            
-                                "从来没有真正的绝境, 只有心灵的迷途",
-                            
-                                "Never really desperate, only the lost of the soul",
-                            
-                        ],
-                        startDelay: 300,
-                        typeSpeed: 100,
-                        loop: true,
-                        backSpeed: 50,
-                        showCursor: true
-                    });
-                </script>
+                    光影与思考同行——闫政佳的观影记录与 Python 数据清洗实践
                 
             </div>
         </div>
@@ -529,7 +532,8 @@
 </script>
 <script>
     
-      var bannerUrl = "/medias/featureimages/" + Math.floor(Math.random() * 24) + '.jpg';
+      // 每天切换 banner 图.  Switch banner image every day.
+      var bannerUrl = "/medias/banner/" + new Date().getDay() + '.jpg';
     
     $('.bg-cover.about-cover').css('background-image', 'url(' + bannerUrl + ')');
 
@@ -537,14 +541,21 @@
 
 
 
+            <div class="author-hero-card">
+                <img src="/medias/avatar.jpg" alt="闫政佳头像">
+                <div>
+                    <div class="a-name">博主头像 ｜ 作者：闫政佳</div>
+                    <div class="a-desc">在校大学生 · 分享《奇迹·笨小孩》《乐业中国·第二季》观影记录与 Python 数据清洗实践</div>
+                </div>
+            </div>
             <div class="cover-btns">
-                <a href="#indexCard" class="waves-effect waves-light btn">
+                <a href="#articles" class="waves-effect waves-light btn">
                     <i class="fa fa-angle-double-down"></i>开始阅读
                 </a>
 
                 
-                    <a href="https://github.com/blinkfox/hexo-theme-matery" class="waves-effect waves-light btn" target="_blank">
-                        <i class="fab fa-github-alt"></i>Github
+                    <a href="https://github.com/2132811295-gif" class="waves-effect waves-light btn" target="_blank">
+                        <i class="fab fa-github-alt"></i>GitHub
                     </a>
                 
             </div>
@@ -555,7 +566,7 @@
 
 
 
-    <a href="mailto:yanzhengjia@users.noreply.github.com" class="tooltipped" target="_blank" data-tooltip="邮件联系我" data-position="top" data-delay="50">
+    <a href="mailto:2132811295-gif@users.noreply.github.com" class="tooltipped" target="_blank" data-tooltip="邮件联系我" data-position="top" data-delay="50">
         <i class="fas fa-envelope-open"></i>
     </a>
 
@@ -602,7 +613,7 @@
         coverSlider.carousel({
             duration: Number('120'),
             fullWidth: true,
-            indicators: 'true' === 'true',
+            indicators: 'false' === 'true',
             onCycleTo() {
                 if (!initUserPressedOrDraggedActive) {
                     // console.log('initUserPressedOrDraggedActive')
@@ -614,32 +625,11 @@
 
         let carouselIntervalId;
         
-        // Loop to call the next cover article picture.
-        let autoCarousel = function () {
-            carouselIntervalId = setInterval(function () {
-                coverSlider.carousel('next');
-            }, 5000);
-        };
-        autoCarousel();
-        
 
         function restartPlay() {
             
-            clearInterval(carouselIntervalId);
-            autoCarousel();
-            
         };
 
-        
-        // prev and next cover post.
-        $('#prev-cover').click(function () {
-            coverSlider.carousel('prev');
-            restartPlay();
-        });
-        $('#next-cover').click(function () {
-            coverSlider.carousel('next');
-            restartPlay();
-        });
         
     });
 </script>
@@ -648,43 +638,6 @@
 
 <main class="content">
 
-    
-    <div id="indexCard" class="index-card">
-        <div class="container ">
-            <div class="card">
-                <div class="card-content">
-                    
-                        <div class="dream">
-    
-    <div class="title center-align">
-        <i class="far fa-lightbulb"></i>&nbsp;&nbsp;少年当有凌云志
-    </div>
-    
-    <div class="row">
-        <div class="col l8 offset-l2 m10 offset-m1 s10 offset-s1 center-align text">
-            所谓奇迹，不过是平凡的人把一件小事做到极致；所谓成长，就是在挫折里依然相信光、追随光、成为光。
-        </div>
-    </div>
-</div>
-
-                    
-
-                    
-
-                    
-
-                    
-                    <div id="recommend-sections" class="recommend">
-                        
-
-
-
-                    </div>
-                    
-                </div>
-            </div>
-        </div>
-    </div>
     
 
     
@@ -699,10 +652,9 @@
                     <a href="/posts/39b/">
                         <div class="card-image">
                             
+                            <img src="/medias/banner/5.jpg" class="responsive-img" alt="Python 数据清洗实践记录">
                             
-                            <img src="/medias/featureimages/19.jpg" class="responsive-img" alt="上海餐饮清洗后数据分析——64,028 条记录的分布、消费与口碑洞察">
-                            
-                            <span class="card-title">上海餐饮清洗后数据分析——64,028 条记录的分布、消费与口碑洞察</span>
+                            <span class="card-title">Python 数据清洗实践记录</span>
                         </div>
                     </a>
 
@@ -710,9 +662,10 @@
                         <div class="summary block-with-text">
                             
                                 
-本篇为 《上海餐饮_清洗后》数据表单 的独立分享文章，包含原始清洗后 Excel 文件下载、字段说明、核心统计指标、可视化图表与数据口径提醒。
+本记录为上海餐饮数据的 Python 清洗实践全过程，包含数据概况、清洗主要步骤、手工清洗与自动化清洗的对比及个人思考，以及清洗前后各前 50 行的真实数据样例表格。
 
-一、数据文件下载点击下面链接即可下载清洗后的完整 Excel 表单（与原附件内容完全一致，为
+
+.clean-sample table { width: 100%
                             
                         </div>
                         <div class="publish-info">
@@ -723,8 +676,8 @@
                                 
                                 <i class="fas fa-bookmark fa-fw icon-category"></i>
                                 
-                                <a href="/categories/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/" class="post-category">
-                                    数据分析
+                                <a href="/categories/%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97%E5%AE%9E%E8%B7%B5/" class="post-category">
+                                    数据清洗实践
                                 </a>
                                 
                                 
@@ -735,16 +688,16 @@
                     
                     <div class="card-action article-tags">
                         
-                        <a href="/tags/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/">
-                            <span class="chip bg-color">数据分析</span>
+                        <a href="/tags/Python/">
+                            <span class="chip bg-color">Python</span>
+                        </a>
+                        
+                        <a href="/tags/%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97/">
+                            <span class="chip bg-color">数据清洗</span>
                         </a>
                         
                         <a href="/tags/%E4%B8%8A%E6%B5%B7%E9%A4%90%E9%A5%AE/">
                             <span class="chip bg-color">上海餐饮</span>
-                        </a>
-                        
-                        <a href="/tags/Excel/">
-                            <span class="chip bg-color">Excel</span>
                         </a>
                         
                     </div>
@@ -759,10 +712,9 @@
                     <a href="/posts/d3e0/">
                         <div class="card-image">
                             
+                            <img src="/medias/banner/3.jpg" class="responsive-img" alt="《乐业中国·第二季》观影记录">
                             
-                            <img src="/medias/featureimages/18.jpg" class="responsive-img" alt="青春不设限，合伙共成长——大学生创业励志片观后感">
-                            
-                            <span class="card-title">青春不设限，合伙共成长——大学生创业励志片观后感</span>
+                            <span class="card-title">《乐业中国·第二季》观影记录</span>
                         </div>
                     </a>
 
@@ -770,10 +722,10 @@
                         <div class="summary block-with-text">
                             
                                 
-注：题目中的“大学生创业励志片”未指定具体片名，本篇选取这一题材中最具代表性的经典影片——《中国合伙人》（2013 年上映，陈可辛执导，黄晓明、邓超、佟大为主演）作为观后感对象，并结合当代大学生创业展开思考。
+影片信息：职业观察类纪录片《乐业中国·第二季》（又名《乐业中国2022》），由 SMG 纪录片中心、人民日报数字传播、BOSS 直聘联合出品，秦博担任总导演，2022 年 12 月开播。本记录为个人观影后的真实感悟。
 
 
-一、三个年轻人的起点：从
+一、以年龄为轴，
                             
                         </div>
                         <div class="publish-info">
@@ -784,8 +736,8 @@
                                 
                                 <i class="fas fa-bookmark fa-fw icon-category"></i>
                                 
-                                <a href="/categories/%E5%85%89%E5%BD%B1%E6%89%8B%E8%AE%B0/" class="post-category">
-                                    光影手记
+                                <a href="/categories/%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" class="post-category">
+                                    观影记录
                                 </a>
                                 
                                 
@@ -800,16 +752,12 @@
                             <span class="chip bg-color">观后感</span>
                         </a>
                         
-                        <a href="/tags/%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%88%9B%E4%B8%9A/">
-                            <span class="chip bg-color">大学生创业</span>
+                        <a href="/tags/%E4%B9%90%E4%B8%9A%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%BA%8C%E5%AD%A3/">
+                            <span class="chip bg-color">乐业中国第二季</span>
                         </a>
                         
-                        <a href="/tags/%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BC%99%E4%BA%BA/">
-                            <span class="chip bg-color">中国合伙人</span>
-                        </a>
-                        
-                        <a href="/tags/%E5%88%9B%E4%B8%9A%E6%80%9D%E8%80%83/">
-                            <span class="chip bg-color">创业思考</span>
+                        <a href="/tags/%E8%81%8C%E4%B8%9A%E4%B8%8E%E5%88%9B%E4%B8%9A/">
+                            <span class="chip bg-color">职业与创业</span>
                         </a>
                         
                     </div>
@@ -824,10 +772,9 @@
                     <a href="/posts/a82a/">
                         <div class="card-image">
                             
+                            <img src="/medias/banner/1.jpg" class="responsive-img" alt="《奇迹·笨小孩》观影记录">
                             
-                            <img src="/medias/featureimages/20.jpg" class="responsive-img" alt="在尘埃里开出花来——电影《奇迹·笨小孩》观后感">
-                            
-                            <span class="card-title">在尘埃里开出花来——电影《奇迹·笨小孩》观后感</span>
+                            <span class="card-title">《奇迹·笨小孩》观影记录</span>
                         </div>
                     </a>
 
@@ -835,10 +782,10 @@
                         <div class="summary block-with-text">
                             
                                 
-所谓奇迹，不是天上掉下来的好运气，而是一群被生活逼到墙角的人，咬着牙把每一步都走稳之后开出的花。
+影片信息：剧情励志电影《奇迹·笨小孩》（2022 年春节档上映），导演文牧野，领衔主演易烊千玺。本记录为个人观影后的真实感悟。
 
 
-一、市井烟火里的“生死时速”看完文牧野执导、易烊千玺主演的《奇迹·笨小孩》，我最先记住的不是结尾高光时刻的掌声，而是深圳城中村狭窄楼道里
+一、市井烟火里的“生死时速”看完文牧野执导、易烊千玺主演的《奇迹·笨小孩》，我最先记住的不是结尾高光时刻的
                             
                         </div>
                         <div class="publish-info">
@@ -849,8 +796,8 @@
                                 
                                 <i class="fas fa-bookmark fa-fw icon-category"></i>
                                 
-                                <a href="/categories/%E5%85%89%E5%BD%B1%E6%89%8B%E8%AE%B0/" class="post-category">
-                                    光影手记
+                                <a href="/categories/%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" class="post-category">
+                                    观影记录
                                 </a>
                                 
                                 
@@ -861,16 +808,16 @@
                     
                     <div class="card-action article-tags">
                         
+                        <a href="/tags/%E5%A5%87%E8%BF%B9%E7%AC%A8%E5%B0%8F%E5%AD%A9/">
+                            <span class="chip bg-color">奇迹笨小孩</span>
+                        </a>
+                        
                         <a href="/tags/%E8%A7%82%E5%90%8E%E6%84%9F/">
                             <span class="chip bg-color">观后感</span>
                         </a>
                         
-                        <a href="/tags/%E7%94%B5%E5%BD%B1/">
-                            <span class="chip bg-color">电影</span>
-                        </a>
-                        
-                        <a href="/tags/%E5%A5%87%E8%BF%B9%E7%AC%A8%E5%B0%8F%E5%AD%A9/">
-                            <span class="chip bg-color">奇迹笨小孩</span>
+                        <a href="/tags/%E5%8A%B1%E5%BF%97/">
+                            <span class="chip bg-color">励志</span>
                         </a>
                         
                     </div>
@@ -904,7 +851,7 @@
             <br>
             
                 &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数:&nbsp;<span
-                        class="white-color">5.3k</span>
+                        class="white-color">6.4k</span>
             
             
             
@@ -990,7 +937,7 @@
 
 
 
-    <a href="mailto:yanzhengjia@users.noreply.github.com" class="tooltipped" target="_blank" data-tooltip="邮件联系我" data-position="top" data-delay="50">
+    <a href="mailto:2132811295-gif@users.noreply.github.com" class="tooltipped" target="_blank" data-tooltip="邮件联系我" data-position="top" data-delay="50">
         <i class="fas fa-envelope-open"></i>
     </a>
 

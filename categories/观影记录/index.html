@@ -4,8 +4,8 @@
 
 <head>
     <meta charset="utf-8">
-    <meta name="keywords" content="标签: Excel, 闫政佳,电影观后感,奇迹笨小孩,大学生创业,上海餐饮数据分析">
-    <meta name="description" content="闫政佳的个人博客，分享电影观后感、大学生创业思考与餐饮数据洞察。">
+    <meta name="keywords" content="分类: 观影记录, 闫政佳,电影观后感,奇迹笨小孩,大学生创业,上海餐饮数据分析">
+    <meta name="description" content="光影与思考同行——闫政佳的观影记录与 Python 数据清洗实践">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
     <meta name="renderer" content="webkit|ie-stand|ie-comp">
@@ -17,7 +17,7 @@
     <!-- Global site tag (gtag.js) - Google Analytics -->
 
 
-    <title>标签: Excel | 闫政佳</title>
+    <title>分类: 观影记录 | 闫政佳</title>
     <link rel="icon" type="image/png" href="/favicon.png">
     
 
@@ -44,8 +44,6 @@
 
 
 
-    
-        <link rel="stylesheet" type="text/css" href="/css/reward.css">
     
 
 
@@ -227,7 +225,7 @@
         <div class="logo-name">闫政佳</div>
         <div class="logo-desc">
             
-            闫政佳的个人博客，分享电影观后感、大学生创业思考与餐饮数据洞察。
+            光影与思考同行——闫政佳的观影记录与 Python 数据清洗实践
             
         </div>
     </div>
@@ -448,30 +446,13 @@
         <div class="brand">
             <div class="title center-align">
                 
-                光影与思考同行，记录成长足迹
+                闫政佳的个人博客
                 
             </div>
 
             <div class="description center-align">
                 
-                <span id="subtitle"></span>
-                <script src="/libs/typed/typed.js"></script>
-                <script>
-                    var typed = new Typed("#subtitle", {
-                        strings: [ 
-                            
-                                "从来没有真正的绝境, 只有心灵的迷途",
-                            
-                                "Never really desperate, only the lost of the soul",
-                            
-                        ],
-                        startDelay: 300,
-                        typeSpeed: 100,
-                        loop: true,
-                        backSpeed: 50,
-                        showCursor: true
-                    });
-                </script>
+                    光影与思考同行——闫政佳的观影记录与 Python 数据清洗实践
                 
             </div>
         </div>
@@ -486,7 +467,8 @@
 </script>
 <script>
     
-      var bannerUrl = "/medias/featureimages/" + Math.floor(Math.random() * 24) + '.jpg';
+      // 每天切换 banner 图.  Switch banner image every day.
+      var bannerUrl = "/medias/banner/" + new Date().getDay() + '.jpg';
     
     $('.bg-cover.about-cover').css('background-image', 'url(' + bannerUrl + ')');
 
@@ -500,118 +482,65 @@
 
     
 
-<div id="tags" class="container chip-container">
+<div id="category-cloud" class="container chip-container">
     <div class="card">
         <div class="card-content">
             <div class="tag-title center-align">
-                <i class="fas fa-tags"></i>&nbsp;&nbsp;文章标签
+                <i class="fas fa-bookmark"></i>&nbsp;&nbsp;文章分类
             </div>
             <div class="tag-chips">
                 
                 
-                <a href="/tags/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/" title="数据分析: 1">
+                
+                <a href="/categories/%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97%E5%AE%9E%E8%B7%B5/" title="数据清洗实践: 1">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
-                            data-tagname="数据分析" style="background-color: #F9EBEA;">数据分析
+                            style="background-color: #F9EBEA;">数据清洗实践
                         <span class="tag-length">1</span>
                     </span>
                 </a>
                 
                 
-                <a href="/tags/%E4%B8%8A%E6%B5%B7%E9%A4%90%E9%A5%AE/" title="上海餐饮: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="上海餐饮" style="background-color: #F5EEF8;">上海餐饮
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/Excel/" title="Excel: 1">
+                <a href="/categories/%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" title="观影记录: 2">
                     <span class="chip center-align waves-effect waves-light
                              chip-active "
-                            data-tagname="Excel" style="background-color: #D5F5E3;">Excel
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E8%A7%82%E5%90%8E%E6%84%9F/" title="观后感: 2">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="观后感" style="background-color: #E8F8F5;">观后感
+                            style="background-color: #F5EEF8;">观影记录
                         <span class="tag-length">2</span>
                     </span>
                 </a>
                 
-                
-                <a href="/tags/%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%88%9B%E4%B8%9A/" title="大学生创业: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="大学生创业" style="background-color: #FEF9E7;">大学生创业
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BC%99%E4%BA%BA/" title="中国合伙人: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="中国合伙人" style="background-color: #F8F9F9;">中国合伙人
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E5%88%9B%E4%B8%9A%E6%80%9D%E8%80%83/" title="创业思考: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="创业思考" style="background-color: #82E0AA;">创业思考
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E7%94%B5%E5%BD%B1/" title="电影: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="电影" style="background-color: #D7BDE2;">电影
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E5%A5%87%E8%BF%B9%E7%AC%A8%E5%B0%8F%E5%AD%A9/" title="奇迹笨小孩: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="奇迹笨小孩" style="background-color: #A3E4D7;">奇迹笨小孩
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
                 
             </div>
         </div>
     </div>
 </div>
 
+
     
 
     <article id="articles" class="container articles">
         <div class="row tags-posts">
             
-            
-            <div class="article tag-post col s12 m6 l4" data-tags="数据分析, 上海餐饮, Excel" data-aos="fade-up">
+            <div class="article tag-post col s12 m6 l4" data-aos="zoom-in">
                 <div class="card">
-                    <a href="/posts/39b/">
+                    <a href="/posts/d3e0/">
                         <div class="card-image tag-image">
                             
+                            <img src="/medias/banner/3.jpg" class="responsive-img" alt="《乐业中国·第二季》观影记录">
                             
-                            <img src="/medias/featureimages/19.jpg" class="responsive-img" alt="上海餐饮清洗后数据分析——64,028 条记录的分布、消费与口碑洞察">
-                            
-                            <span class="card-title">上海餐饮清洗后数据分析——64,028 条记录的分布、消费与口碑洞察</span>
+                            <span class="card-title">《乐业中国·第二季》观影记录</span>
                         </div>
                     </a>
                     <div class="card-content article-content">
+                        <div class="summary block-with-text">
+                            
+                                
+影片信息：职业观察类纪录片《乐业中国·第二季》（又名《乐业中国2022》），由 SMG 纪录片中心、人民日报数字传播、BOSS 直聘联合出品，秦博担任总导演，2022 年 12 月开播。本记录为个人观影后的真实感悟。
+
+
+一、以年龄为轴，
+                            
+                        </div>
                         <div class="publish-info">
                             <span class="publish-date">
                                 <i class="far fa-clock fa-fw icon-date"></i>2026-12-27
@@ -620,14 +549,89 @@
                                 
                                 <i class="fas fa-bookmark fa-fw icon-category"></i>
                                 
-                                <a href="/categories/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/" class="post-category">
-                                数据分析
+                                <a href="/categories/%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" class="post-category">
+                                    观影记录
                                 </a>
                                 
                                 
                             </span>
                         </div>
                     </div>
+
+                    
+                    <div class="card-action article-tags">
+                        
+                        <a href="/tags/%E8%A7%82%E5%90%8E%E6%84%9F/">
+                            <span class="chip bg-color">观后感</span>
+                        </a>
+                        
+                        <a href="/tags/%E4%B9%90%E4%B8%9A%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%BA%8C%E5%AD%A3/">
+                            <span class="chip bg-color">乐业中国第二季</span>
+                        </a>
+                        
+                        <a href="/tags/%E8%81%8C%E4%B8%9A%E4%B8%8E%E5%88%9B%E4%B8%9A/">
+                            <span class="chip bg-color">职业与创业</span>
+                        </a>
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div class="article tag-post col s12 m6 l4" data-aos="zoom-in">
+                <div class="card">
+                    <a href="/posts/a82a/">
+                        <div class="card-image tag-image">
+                            
+                            <img src="/medias/banner/1.jpg" class="responsive-img" alt="《奇迹·笨小孩》观影记录">
+                            
+                            <span class="card-title">《奇迹·笨小孩》观影记录</span>
+                        </div>
+                    </a>
+                    <div class="card-content article-content">
+                        <div class="summary block-with-text">
+                            
+                                
+影片信息：剧情励志电影《奇迹·笨小孩》（2022 年春节档上映），导演文牧野，领衔主演易烊千玺。本记录为个人观影后的真实感悟。
+
+
+一、市井烟火里的“生死时速”看完文牧野执导、易烊千玺主演的《奇迹·笨小孩》，我最先记住的不是结尾高光时刻的
+                            
+                        </div>
+                        <div class="publish-info">
+                            <span class="publish-date">
+                                <i class="far fa-clock fa-fw icon-date"></i>2026-12-27
+                            </span>
+                            <span class="publish-author">
+                                
+                                <i class="fas fa-bookmark fa-fw icon-category"></i>
+                                
+                                <a href="/categories/%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" class="post-category">
+                                    观影记录
+                                </a>
+                                
+                                
+                            </span>
+                        </div>
+                    </div>
+
+                    
+                    <div class="card-action article-tags">
+                        
+                        <a href="/tags/%E5%A5%87%E8%BF%B9%E7%AC%A8%E5%B0%8F%E5%AD%A9/">
+                            <span class="chip bg-color">奇迹笨小孩</span>
+                        </a>
+                        
+                        <a href="/tags/%E8%A7%82%E5%90%8E%E6%84%9F/">
+                            <span class="chip bg-color">观后感</span>
+                        </a>
+                        
+                        <a href="/tags/%E5%8A%B1%E5%BF%97/">
+                            <span class="chip bg-color">励志</span>
+                        </a>
+                        
+                    </div>
+                    
                 </div>
             </div>
             
@@ -655,7 +659,7 @@
             <br>
             
                 &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数:&nbsp;<span
-                        class="white-color">5.3k</span>
+                        class="white-color">6.4k</span>
             
             
             
@@ -741,7 +745,7 @@
 
 
 
-    <a href="mailto:yanzhengjia@users.noreply.github.com" class="tooltipped" target="_blank" data-tooltip="邮件联系我" data-position="top" data-delay="50">
+    <a href="mailto:2132811295-gif@users.noreply.github.com" class="tooltipped" target="_blank" data-tooltip="邮件联系我" data-position="top" data-delay="50">
         <i class="fas fa-envelope-open"></i>
     </a>
 
