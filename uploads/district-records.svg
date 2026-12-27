@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="468" viewBox="0 0 780 468" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff" rx="10"/>
+<text x="28" y="36" font-size="20" font-weight="bold" fill="#263238">样本记录数 Top 10 行政区标签</text>
+<text x="28" y="62" font-size="13" fill="#607d8b">总记录数 64,028 条；含历史区名标签，未含极小样本的奉贤/金山</text>
+<text x="108" y="113" font-size="14" fill="#37474f" text-anchor="end">浦东新区</text>
+<rect x="120" y="97" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="97" width="462.2" height="22" fill="#1e88e5" rx="4"/>
+<text x="590.2" y="113" font-size="13" fill="#263238">9,244（14.44%）</text>
+<text x="108" y="147" font-size="14" fill="#37474f" text-anchor="end">闵行区</text>
+<rect x="120" y="131" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="131" width="339.6" height="22" fill="#1e88e5" rx="4"/>
+<text x="467.6" y="147" font-size="13" fill="#263238">6,792（10.61%）</text>
+<text x="108" y="181" font-size="14" fill="#37474f" text-anchor="end">松江区</text>
+<rect x="120" y="165" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="165" width="262.5" height="22" fill="#1e88e5" rx="4"/>
+<text x="390.5" y="181" font-size="13" fill="#263238">5,250（8.20%）</text>
+<text x="108" y="215" font-size="14" fill="#37474f" text-anchor="end">宝山区</text>
+<rect x="120" y="199" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="199" width="253.1" height="22" fill="#1e88e5" rx="4"/>
+<text x="381.1" y="215" font-size="13" fill="#263238">5,061（7.90%）</text>
+<text x="108" y="249" font-size="14" fill="#37474f" text-anchor="end">嘉定区</text>
+<rect x="120" y="233" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="233" width="245.8" height="22" fill="#1e88e5" rx="4"/>
+<text x="373.8" y="249" font-size="13" fill="#263238">4,916（7.68%）</text>
+<text x="108" y="283" font-size="14" fill="#37474f" text-anchor="end">徐汇区</text>
+<rect x="120" y="267" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="267" width="224.6" height="22" fill="#1e88e5" rx="4"/>
+<text x="352.6" y="283" font-size="13" fill="#263238">4,491（7.01%）</text>
+<text x="108" y="317" font-size="14" fill="#37474f" text-anchor="end">杨浦区</text>
+<rect x="120" y="301" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="301" width="203.4" height="22" fill="#1e88e5" rx="4"/>
+<text x="331.4" y="317" font-size="13" fill="#263238">4,068（6.35%）</text>
+<text x="108" y="351" font-size="14" fill="#37474f" text-anchor="end">普陀区</text>
+<rect x="120" y="335" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="335" width="190.0" height="22" fill="#1e88e5" rx="4"/>
+<text x="318.0" y="351" font-size="13" fill="#263238">3,799（5.93%）</text>
+<text x="108" y="385" font-size="14" fill="#37474f" text-anchor="end">长宁区</text>
+<rect x="120" y="369" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="369" width="184.9" height="22" fill="#1e88e5" rx="4"/>
+<text x="312.9" y="385" font-size="13" fill="#263238">3,698（5.78%）</text>
+<text x="108" y="419" font-size="14" fill="#37474f" text-anchor="end">青浦区</text>
+<rect x="120" y="403" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="403" width="157.2" height="22" fill="#1e88e5" rx="4"/>
+<text x="285.2" y="419" font-size="13" fill="#263238">3,144（4.91%）</text>
+</svg>
