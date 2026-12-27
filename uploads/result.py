@@ -174,6 +174,8 @@ def clean_data(rows):
 
         # 数值字段统一格式（点评数转整数；经纬度保留原字符串精度，便于核对）
         row[header.index("点评数")] = fmt_number(row[header.index("点评数")])
+        for ci in score_cols:
+            row[ci] = fmt_number(row[ci])
         cleaned_body.append(row)
 
     stats["after_rows"] = len(cleaned_body)
