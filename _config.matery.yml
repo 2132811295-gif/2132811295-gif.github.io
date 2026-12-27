@@ -1,0 +1,65 @@
+# Matery 主题个性化配置（覆盖 themes/matery/_config.yml 对应项）
+menu:
+  首页:
+    url: /
+    icon: fas fa-home
+  分类:
+    url: /categories
+    icon: fas fa-bookmark
+  标签:
+    url: /tags
+    icon: fas fa-tags
+  归档:
+    url: /archives
+    icon: fas fa-archive
+  关于:
+    url: /about
+    icon: fas fa-user-circle
+
+time:
+  enable: true
+  year: 2026
+  month: 12
+  date: 27
+  hour: 16
+  minute: 0
+  second: 0
+
+dream:
+  enable: true
+  showTitle: true
+  title: 少年当有凌云志
+  text: 所谓奇迹，不过是平凡的人把一件小事做到极致；所谓成长，就是在挫折里依然相信光、追随光、成为光。
+
+music:
+  enable: false
+
+video:
+  enable: false
+
+postInfo:
+  date: true
+  update: false
+  wordCount: true
+  totalCount: true
+  min2read: true
+  readCount: false
+
+toc:
+  enable: true
+  number: true
+
+socialLink:
+  github: https://github.com/2132811295-gif
+  email: yanzhengjia@users.noreply.github.com
+  facebook:
+  twitter:
+  qq:
+  weibo:
+
+mathjax:
+  enable: false
+
+summary:
+  trigger: auto
+  limit: 300

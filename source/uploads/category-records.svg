@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="468" viewBox="0 0 780 468" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff" rx="10"/>
+<text x="28" y="36" font-size="20" font-weight="bold" fill="#263238">样本记录数 Top 10 餐饮品类标签</text>
+<text x="28" y="62" font-size="13" fill="#607d8b">品类标签保留原表原值；前 10 类合计占全部记录的 76.31%</text>
+<text x="108" y="113" font-size="14" fill="#37474f" text-anchor="end">快餐</text>
+<rect x="120" y="97" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="97" width="467.1" height="22" fill="#f4511e" rx="4"/>
+<text x="595.1" y="113" font-size="13" fill="#263238">10,744（16.78%）</text>
+<text x="108" y="147" font-size="14" fill="#37474f" text-anchor="end">甜点</text>
+<rect x="120" y="131" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="131" width="352.8" height="22" fill="#f4511e" rx="4"/>
+<text x="480.8" y="147" font-size="13" fill="#263238">8,115（12.67%）</text>
+<text x="108" y="181" font-size="14" fill="#37474f" text-anchor="end">美食</text>
+<rect x="120" y="165" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="165" width="273.5" height="22" fill="#f4511e" rx="4"/>
+<text x="401.5" y="181" font-size="13" fill="#263238">6,290（9.82%）</text>
+<text x="108" y="215" font-size="14" fill="#37474f" text-anchor="end">浙菜</text>
+<rect x="120" y="199" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="199" width="244.1" height="22" fill="#f4511e" rx="4"/>
+<text x="372.1" y="215" font-size="13" fill="#263238">5,615（8.77%）</text>
+<text x="108" y="249" font-size="14" fill="#37474f" text-anchor="end">啡厅</text>
+<rect x="120" y="233" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="233" width="169.6" height="22" fill="#f4511e" rx="4"/>
+<text x="297.6" y="249" font-size="13" fill="#263238">3,900（6.09%）</text>
+<text x="108" y="283" font-size="14" fill="#37474f" text-anchor="end">川菜</text>
+<rect x="120" y="267" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="267" width="168.2" height="22" fill="#f4511e" rx="4"/>
+<text x="296.2" y="283" font-size="13" fill="#263238">3,868（6.04%）</text>
+<text x="108" y="317" font-size="14" fill="#37474f" text-anchor="end">西餐</text>
+<rect x="120" y="301" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="301" width="163.6" height="22" fill="#f4511e" rx="4"/>
+<text x="291.6" y="317" font-size="13" fill="#263238">3,762（5.88%）</text>
+<text x="108" y="351" font-size="14" fill="#37474f" text-anchor="end">火锅</text>
+<rect x="120" y="335" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="335" width="152.4" height="22" fill="#f4511e" rx="4"/>
+<text x="280.4" y="351" font-size="13" fill="#263238">3,505（5.47%）</text>
+<text x="108" y="385" font-size="14" fill="#37474f" text-anchor="end">烧烤</text>
+<rect x="120" y="369" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="369" width="133.1" height="22" fill="#f4511e" rx="4"/>
+<text x="261.1" y="385" font-size="13" fill="#263238">3,061（4.78%）</text>
+<text x="108" y="419" font-size="14" fill="#37474f" text-anchor="end">本菜</text>
+<rect x="120" y="403" width="500" height="22" fill="#f5f7fa" rx="4"/>
+<rect x="120" y="403" width="97.4" height="22" fill="#f4511e" rx="4"/>
+<text x="225.4" y="419" font-size="13" fill="#263238">2,241（3.50%）</text>
+</svg>
